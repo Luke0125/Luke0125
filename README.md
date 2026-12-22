@@ -4,4 +4,4 @@
 - 🔬 **Undergraduate Researcher** at the **Perception and Computational Intelligence (PCI) Lab**
 - 🧠 **Research Interests:** Computer Vision, Deep Learning, Multimodal Learning, Image Segmentation
 - 💻 **Tech Stack:** `Python` `PyTorch` `C++` `C` `Git`
-- 🔗 **Connect with me:** [LinkedIn]([https://www.linkedin.com/in/jihoon-park-ai/) · Email: `id46093912@gmail.com`
+- 🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/jihoon-park-ai/) · Email: `chltjsdlekt@gmail.com`
